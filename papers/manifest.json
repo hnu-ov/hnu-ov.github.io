@@ -1,5 +1,29 @@
 [
   {
+    "id": "2027-retrieval-guided-steering",
+    "title": "Retrieval-Guided Adaptive Steering for Defending Multimodal Jailbreaks of LVLMs",
+    "authors_html": "Yushuo Liu, Chenchen Jing, Shiyu Zhang, Junchao Yuan, <strong>Lei Zhou</strong>, Cheng Yan",
+    "venue_html": "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027.",
+    "year": 2027,
+    "status": "accepted",
+    "paper_url": null,
+    "pdf": null,
+    "repository_url": null,
+    "source_filename": null,
+    "pages": null,
+    "bytes": null,
+    "sha256": null,
+    "ranking": {
+      "ccf": "A",
+      "sci_zone": null,
+      "top": false,
+      "zone_system": null,
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/AI/",
+      "source_note": "AAAI is listed as a CCF A conference.",
+      "pending": []
+    }
+  },
+  {
     "id": "2026-ses-clip",
     "title": "SeS-CLIP: A CLIP-based model for semi-supervised Video Anomaly Detection",
     "authors_html": "Shiyu Zhang, Cheng Yan, Wenjun Wang, <strong>Lei Zhou</strong>",
